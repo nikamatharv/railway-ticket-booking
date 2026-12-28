@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railway Ticket Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Railway Ticket Booking</h1></header>
+<main>
+  <section>
+    <h2>Search trains</h2>
+    <form id="search">
+      <label>From <select id="from"></select></label>
+      <label>To <select id="to"></select></label>
+      <label>Journey date <input type="date" id="date" required></label>
+      <button>Search trains</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <div id="results"></div>
+  </section>
+  <section id="book" hidden>
+    <h2 id="chosen"></h2>
+    <form id="passenger">
+      <label>Passenger name <input id="name" required minlength="3"></label>
+      <label>Age <input id="age" type="number" min="1" max="120" required></label>
+      <button>Book ticket</button>
+    </form>
+  </section>
+  <section>
+    <h2>My bookings</h2>
+    <div id="bookings"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
